@@ -1,0 +1,199 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Private user profile, dietary preferences, allergen restrictions, city, and budget stored per authenticated user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 200
+        },
+        "city": {
+          "type": "string",
+          "enum": ["Bengaluru", "Mumbai", "Delhi", "Hyderabad", "Chennai", "Pune"]
+        },
+        "diet": {
+          "type": "string",
+          "enum": ["veg", "jain", "eggetarian", "nonveg"]
+        },
+        "allergens": {
+          "type": "array",
+          "description": "Restricted allergen identifiers (max 10)."
+        },
+        "budget": {
+          "type": "number",
+          "description": "Default per-order budget in INR."
+        },
+        "spicePreference": {
+          "type": "number",
+          "description": "Preferred maximum spice level 0-5."
+        },
+        "deliveryAddress": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "city", "diet", "allergens", "budget", "updatedAt"]
+    },
+    "FavoriteRestaurant": {
+      "title": "Favorite Restaurant",
+      "description": "Reference to a restaurant favorited by the authenticated user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "restaurantId": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 16,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "restaurantName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "cuisine": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "city": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "restaurantId", "restaurantName", "cuisine", "city", "createdAt"]
+    },
+    "OrderRecord": {
+      "title": "Order Record",
+      "description": "Synced user order snapshot for cross-session order history.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "orderId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "restaurantId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "restaurantName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "status": {
+          "type": "string",
+          "enum": ["PLACED", "ACCEPTED", "PREPARING", "OUT_FOR_DELIVERY", "DELIVERED", "CANCELLED"]
+        },
+        "total": {
+          "type": "number"
+        },
+        "itemCount": {
+          "type": "number"
+        },
+        "etaMinutes": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "orderId", "restaurantId", "restaurantName", "status", "total", "itemCount", "createdAt", "updatedAt"]
+    },
+    "RecentlyViewed": {
+      "title": "Recently Viewed Restaurant",
+      "description": "Tracks restaurants recently opened by the user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "restaurantId": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 16,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "restaurantName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "cuisine": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "viewedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "restaurantId", "restaurantName", "cuisine", "viewedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile and dietary preferences document owned exclusively by userId."
+    },
+    "/users/{userId}/favorites/{restaurantId}": {
+      "schema": { "$ref": "#/entities/FavoriteRestaurant" },
+      "description": "Subcollection of restaurants favorited by userId."
+    },
+    "/users/{userId}/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/OrderRecord" },
+      "description": "Subcollection of userId order history records synced from the commerce engine."
+    },
+    "/users/{userId}/recentlyViewed/{restaurantId}": {
+      "schema": { "$ref": "#/entities/RecentlyViewed" },
+      "description": "Subcollection of recently viewed restaurants for userId."
+    }
+  }
+}

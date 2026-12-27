@@ -1,0 +1,181 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidAllergens(arr) {
+      return arr is list
+        && arr.size() <= 10
+        && (arr.size() == 0 || (arr[0] is string && arr[0].size() <= 32));
+    }
+
+    function isValidCity(city) {
+      return city is string && city in ['Bengaluru', 'Mumbai', 'Delhi', 'Hyderabad', 'Chennai', 'Pune'];
+    }
+
+    function isValidDiet(diet) {
+      return diet is string && diet in ['veg', 'jain', 'eggetarian', 'nonveg'];
+    }
+
+    function isValidOrderStatus(status) {
+      return status is string && status in ['PLACED', 'ACCEPTED', 'PREPARING', 'OUT_FOR_DELIVERY', 'DELIVERED', 'CANCELLED'];
+    }
+
+    function isValidUserProfile(data) {
+      return data.keys().hasAll(['uid', 'displayName', 'city', 'diet', 'allergens', 'budget', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'email', 'city', 'diet', 'allergens', 'budget', 'spicePreference', 'deliveryAddress', 'updatedAt'])
+        && data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128 && data.uid == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 100
+        && (!('email' in data) || (data.email is string && data.email.size() <= 200))
+        && isValidCity(data.city)
+        && isValidDiet(data.diet)
+        && isValidAllergens(data.allergens)
+        && data.budget is number && data.budget >= 50 && data.budget <= 50000
+        && (!('spicePreference' in data) || (data.spicePreference is number && data.spicePreference >= 0 && data.spicePreference <= 5))
+        && (!('deliveryAddress' in data) || (data.deliveryAddress is string && data.deliveryAddress.size() <= 300))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidFavorite(data) {
+      return data.keys().hasAll(['userId', 'restaurantId', 'restaurantName', 'cuisine', 'city', 'createdAt'])
+        && data.keys().hasOnly(['userId', 'restaurantId', 'restaurantName', 'cuisine', 'city', 'createdAt'])
+        && data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 && data.userId == request.auth.uid
+        && isValidId(data.restaurantId) && data.restaurantId.size() <= 16
+        && data.restaurantName is string && data.restaurantName.size() >= 1 && data.restaurantName.size() <= 120
+        && data.cuisine is string && data.cuisine.size() >= 1 && data.cuisine.size() <= 60
+        && data.city is string && data.city.size() >= 1 && data.city.size() <= 60
+        && data.createdAt is timestamp;
+    }
+
+    function isValidOrderRecord(data) {
+      return data.keys().hasAll(['userId', 'orderId', 'restaurantId', 'restaurantName', 'status', 'total', 'itemCount', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['userId', 'orderId', 'restaurantId', 'restaurantName', 'status', 'total', 'itemCount', 'etaMinutes', 'createdAt', 'updatedAt'])
+        && data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 && data.userId == request.auth.uid
+        && isValidId(data.orderId) && data.orderId.size() <= 64
+        && isValidId(data.restaurantId) && data.restaurantId.size() <= 32
+        && data.restaurantName is string && data.restaurantName.size() >= 1 && data.restaurantName.size() <= 120
+        && isValidOrderStatus(data.status)
+        && data.total is number && data.total >= 0 && data.total <= 200000
+        && data.itemCount is number && data.itemCount >= 1 && data.itemCount <= 100
+        && (!('etaMinutes' in data) || (data.etaMinutes is number && data.etaMinutes >= 0 && data.etaMinutes <= 240))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidRecentlyViewed(data) {
+      return data.keys().hasAll(['userId', 'restaurantId', 'restaurantName', 'cuisine', 'viewedAt'])
+        && data.keys().hasOnly(['userId', 'restaurantId', 'restaurantName', 'cuisine', 'viewedAt'])
+        && data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 && data.userId == request.auth.uid
+        && isValidId(data.restaurantId) && data.restaurantId.size() <= 16
+        && data.restaurantName is string && data.restaurantName.size() >= 1 && data.restaurantName.size() <= 120
+        && data.cuisine is string && data.cuisine.size() >= 1 && data.cuisine.size() <= 60
+        && data.viewedAt is timestamp;
+    }
+
+    // Strict per-user profile (PII isolated to owner only)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().uid == userId
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'city', 'diet', 'allergens', 'budget', 'spicePreference', 'deliveryAddress', 'updatedAt']);
+      allow delete: if isValidId(userId) && isOwner(userId);
+
+      // Favorites subcollection
+      match /favorites/{restaurantId} {
+        allow get: if isValidId(userId) && isValidId(restaurantId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.userId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(restaurantId)
+          && isOwner(userId)
+          && isValidFavorite(incoming())
+          && incoming().restaurantId == restaurantId
+          && incoming().createdAt == request.time;
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(restaurantId) && isOwner(userId);
+      }
+
+      // Synced order history subcollection
+      match /orders/{orderId} {
+        allow get: if isValidId(userId) && isValidId(orderId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.userId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(orderId)
+          && isOwner(userId)
+          && isValidOrderRecord(incoming())
+          && incoming().orderId == orderId
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(orderId)
+          && isOwner(userId)
+          && isValidOrderRecord(incoming())
+          && !(existing().status in ['DELIVERED', 'CANCELLED'])
+          && incoming().userId == existing().userId
+          && incoming().orderId == existing().orderId
+          && incoming().restaurantId == existing().restaurantId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'etaMinutes', 'updatedAt']);
+        allow delete: if false;
+      }
+
+      // Recently viewed restaurants subcollection
+      match /recentlyViewed/{restaurantId} {
+        allow get: if isValidId(userId) && isValidId(restaurantId) && isOwner(userId);
+        allow list: if isOwner(userId) && resource.data.userId == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(restaurantId)
+          && isOwner(userId)
+          && isValidRecentlyViewed(incoming())
+          && incoming().restaurantId == restaurantId
+          && incoming().viewedAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(restaurantId)
+          && isOwner(userId)
+          && isValidRecentlyViewed(incoming())
+          && incoming().userId == existing().userId
+          && incoming().restaurantId == existing().restaurantId
+          && incoming().viewedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['restaurantName', 'cuisine', 'viewedAt']);
+        allow delete: if isValidId(userId) && isValidId(restaurantId) && isOwner(userId);
+      }
+    }
+  }
+}

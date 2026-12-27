@@ -1,0 +1,2293 @@
+{
+  "users": {
+    "USR_EVAL_1cbedd7b7ebe": {
+      "id": "USR_EVAL_1cbedd7b7ebe",
+      "email": "usr_eval_1cbedd7b7ebe@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.817Z"
+    },
+    "USR_EVAL_abb31bbe3ecd": {
+      "id": "USR_EVAL_abb31bbe3ecd",
+      "email": "usr_eval_abb31bbe3ecd@eval.twiggygenie.local",
+      "name": "Eval User (jain)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.886Z"
+    },
+    "USR_EVAL_b21b55dfee2d": {
+      "id": "USR_EVAL_b21b55dfee2d",
+      "email": "usr_eval_b21b55dfee2d@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.893Z"
+    },
+    "USR_EVAL_b6b2acfa3c30": {
+      "id": "USR_EVAL_b6b2acfa3c30",
+      "email": "usr_eval_b6b2acfa3c30@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.898Z"
+    },
+    "USR_EVAL_5eb8b1dcf994": {
+      "id": "USR_EVAL_5eb8b1dcf994",
+      "email": "usr_eval_5eb8b1dcf994@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.903Z"
+    },
+    "USR_EVAL_317df39e14b2": {
+      "id": "USR_EVAL_317df39e14b2",
+      "email": "usr_eval_317df39e14b2@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.913Z"
+    },
+    "USR_EVAL_1e15f9de6511": {
+      "id": "USR_EVAL_1e15f9de6511",
+      "email": "usr_eval_1e15f9de6511@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.920Z"
+    },
+    "USR_EVAL_7c67b5a737cd": {
+      "id": "USR_EVAL_7c67b5a737cd",
+      "email": "usr_eval_7c67b5a737cd@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.926Z"
+    },
+    "USR_EVAL_6648f6b84b6d": {
+      "id": "USR_EVAL_6648f6b84b6d",
+      "email": "usr_eval_6648f6b84b6d@eval.twiggygenie.local",
+      "name": "Eval User (jain)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:29.986Z"
+    },
+    "USR_EVAL_17da64fde9af": {
+      "id": "USR_EVAL_17da64fde9af",
+      "email": "usr_eval_17da64fde9af@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.020Z"
+    },
+    "USR_EVAL_bb0b3ad8e60a": {
+      "id": "USR_EVAL_bb0b3ad8e60a",
+      "email": "usr_eval_bb0b3ad8e60a@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.031Z"
+    },
+    "USR_EVAL_dcedccf47983": {
+      "id": "USR_EVAL_dcedccf47983",
+      "email": "usr_eval_dcedccf47983@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.037Z"
+    },
+    "USR_EVAL_cb2368b72e60": {
+      "id": "USR_EVAL_cb2368b72e60",
+      "email": "usr_eval_cb2368b72e60@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.044Z"
+    },
+    "USR_EVAL_b9a11971c6c2": {
+      "id": "USR_EVAL_b9a11971c6c2",
+      "email": "usr_eval_b9a11971c6c2@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.048Z"
+    },
+    "USR_EVAL_b62ff5a531f0": {
+      "id": "USR_EVAL_b62ff5a531f0",
+      "email": "usr_eval_b62ff5a531f0@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.068Z"
+    },
+    "USR_EVAL_d40912c70961": {
+      "id": "USR_EVAL_d40912c70961",
+      "email": "usr_eval_d40912c70961@eval.twiggygenie.local",
+      "name": "Eval User (jain)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.072Z"
+    },
+    "USR_EVAL_f4573e6c3955": {
+      "id": "USR_EVAL_f4573e6c3955",
+      "email": "usr_eval_f4573e6c3955@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.076Z"
+    },
+    "USR_EVAL_5b24d40d75fe": {
+      "id": "USR_EVAL_5b24d40d75fe",
+      "email": "usr_eval_5b24d40d75fe@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.080Z"
+    },
+    "USR_EVAL_93db1360422d": {
+      "id": "USR_EVAL_93db1360422d",
+      "email": "usr_eval_93db1360422d@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.084Z"
+    },
+    "USR_EVAL_1bccd5c77358": {
+      "id": "USR_EVAL_1bccd5c77358",
+      "email": "usr_eval_1bccd5c77358@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.087Z"
+    },
+    "USR_EVAL_b5902567af09": {
+      "id": "USR_EVAL_b5902567af09",
+      "email": "usr_eval_b5902567af09@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.091Z"
+    },
+    "USR_EVAL_f199388cc9b7": {
+      "id": "USR_EVAL_f199388cc9b7",
+      "email": "usr_eval_f199388cc9b7@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.095Z"
+    },
+    "USR_EVAL_79d09acbd36a": {
+      "id": "USR_EVAL_79d09acbd36a",
+      "email": "usr_eval_79d09acbd36a@eval.twiggygenie.local",
+      "name": "Eval User (jain)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.099Z"
+    },
+    "USR_EVAL_59012752ab7e": {
+      "id": "USR_EVAL_59012752ab7e",
+      "email": "usr_eval_59012752ab7e@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.103Z"
+    },
+    "USR_EVAL_458cda0faa49": {
+      "id": "USR_EVAL_458cda0faa49",
+      "email": "usr_eval_458cda0faa49@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.106Z"
+    },
+    "USR_EVAL_33b01a9bf451": {
+      "id": "USR_EVAL_33b01a9bf451",
+      "email": "usr_eval_33b01a9bf451@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.109Z"
+    },
+    "USR_EVAL_da03d9553183": {
+      "id": "USR_EVAL_da03d9553183",
+      "email": "usr_eval_da03d9553183@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.114Z"
+    },
+    "USR_EVAL_4e6ff2ec0518": {
+      "id": "USR_EVAL_4e6ff2ec0518",
+      "email": "usr_eval_4e6ff2ec0518@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.118Z"
+    },
+    "USR_EVAL_238f370bbb19": {
+      "id": "USR_EVAL_238f370bbb19",
+      "email": "usr_eval_238f370bbb19@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.125Z"
+    },
+    "USR_EVAL_2c2760b2ac7b": {
+      "id": "USR_EVAL_2c2760b2ac7b",
+      "email": "usr_eval_2c2760b2ac7b@eval.twiggygenie.local",
+      "name": "Eval User (jain)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.128Z"
+    },
+    "USR_EVAL_c8115bdd0939": {
+      "id": "USR_EVAL_c8115bdd0939",
+      "email": "usr_eval_c8115bdd0939@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.132Z"
+    },
+    "USR_EVAL_5e22d49db180": {
+      "id": "USR_EVAL_5e22d49db180",
+      "email": "usr_eval_5e22d49db180@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.136Z"
+    },
+    "USR_EVAL_bc3b8058633c": {
+      "id": "USR_EVAL_bc3b8058633c",
+      "email": "usr_eval_bc3b8058633c@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.140Z"
+    },
+    "USR_EVAL_7ba1e0798f75": {
+      "id": "USR_EVAL_7ba1e0798f75",
+      "email": "usr_eval_7ba1e0798f75@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.144Z"
+    },
+    "USR_EVAL_e9b4e0bd18de": {
+      "id": "USR_EVAL_e9b4e0bd18de",
+      "email": "usr_eval_e9b4e0bd18de@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.147Z"
+    },
+    "USR_EVAL_1f032edfdbd5": {
+      "id": "USR_EVAL_1f032edfdbd5",
+      "email": "usr_eval_1f032edfdbd5@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.151Z"
+    },
+    "USR_EVAL_81432a1c4eb0": {
+      "id": "USR_EVAL_81432a1c4eb0",
+      "email": "usr_eval_81432a1c4eb0@eval.twiggygenie.local",
+      "name": "Eval User (jain)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.155Z"
+    },
+    "USR_EVAL_91effcdee3a0": {
+      "id": "USR_EVAL_91effcdee3a0",
+      "email": "usr_eval_91effcdee3a0@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.159Z"
+    },
+    "USR_EVAL_71d93d370163": {
+      "id": "USR_EVAL_71d93d370163",
+      "email": "usr_eval_71d93d370163@eval.twiggygenie.local",
+      "name": "Eval User (veg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.162Z"
+    },
+    "USR_EVAL_588a6a828cc4": {
+      "id": "USR_EVAL_588a6a828cc4",
+      "email": "usr_eval_588a6a828cc4@eval.twiggygenie.local",
+      "name": "Eval User (nonveg)",
+      "auth_provider": "eval",
+      "created_at": "2026-12-27T11:51:30.166Z"
+    }
+  },
+  "profiles": {
+    "USR_EVAL_1cbedd7b7ebe": {
+      "user_id": "USR_EVAL_1cbedd7b7ebe",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_1cbedd7b7ebe@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "city": "Bengaluru",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Bengaluru",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.818Z"
+    },
+    "USR_EVAL_abb31bbe3ecd": {
+      "user_id": "USR_EVAL_abb31bbe3ecd",
+      "name": "Eval User (jain)",
+      "email": "usr_eval_abb31bbe3ecd@eval.twiggygenie.local",
+      "diet": "jain",
+      "allergens": [],
+      "city": "Mumbai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Mumbai",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.886Z"
+    },
+    "USR_EVAL_b21b55dfee2d": {
+      "user_id": "USR_EVAL_b21b55dfee2d",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_b21b55dfee2d@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [
+        "shellfish"
+      ],
+      "city": "Chennai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Chennai",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.893Z"
+    },
+    "USR_EVAL_b6b2acfa3c30": {
+      "user_id": "USR_EVAL_b6b2acfa3c30",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_b6b2acfa3c30@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [],
+      "city": "Delhi",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.898Z"
+    },
+    "USR_EVAL_5eb8b1dcf994": {
+      "user_id": "USR_EVAL_5eb8b1dcf994",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_5eb8b1dcf994@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [],
+      "city": "Pune",
+      "budget": 400,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.903Z"
+    },
+    "USR_EVAL_317df39e14b2": {
+      "user_id": "USR_EVAL_317df39e14b2",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_317df39e14b2@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [
+        "peanut"
+      ],
+      "city": "Bengaluru",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Bengaluru",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.913Z"
+    },
+    "USR_EVAL_1e15f9de6511": {
+      "user_id": "USR_EVAL_1e15f9de6511",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_1e15f9de6511@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "city": "Bengaluru",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Bengaluru",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.920Z"
+    },
+    "USR_EVAL_7c67b5a737cd": {
+      "user_id": "USR_EVAL_7c67b5a737cd",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_7c67b5a737cd@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Mumbai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Mumbai",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.926Z"
+    },
+    "USR_EVAL_6648f6b84b6d": {
+      "user_id": "USR_EVAL_6648f6b84b6d",
+      "name": "Eval User (jain)",
+      "email": "usr_eval_6648f6b84b6d@eval.twiggygenie.local",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "city": "Delhi",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:29.986Z"
+    },
+    "USR_EVAL_17da64fde9af": {
+      "user_id": "USR_EVAL_17da64fde9af",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_17da64fde9af@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "city": "Hyderabad",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Hyderabad",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.020Z"
+    },
+    "USR_EVAL_bb0b3ad8e60a": {
+      "user_id": "USR_EVAL_bb0b3ad8e60a",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_bb0b3ad8e60a@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [],
+      "city": "Pune",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.031Z"
+    },
+    "USR_EVAL_dcedccf47983": {
+      "user_id": "USR_EVAL_dcedccf47983",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_dcedccf47983@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "city": "Chennai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Chennai",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.037Z"
+    },
+    "USR_EVAL_cb2368b72e60": {
+      "user_id": "USR_EVAL_cb2368b72e60",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_cb2368b72e60@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "city": "Bengaluru",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Bengaluru",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.044Z"
+    },
+    "USR_EVAL_b9a11971c6c2": {
+      "user_id": "USR_EVAL_b9a11971c6c2",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_b9a11971c6c2@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "city": "Mumbai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Mumbai",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.048Z"
+    },
+    "USR_EVAL_b62ff5a531f0": {
+      "user_id": "USR_EVAL_b62ff5a531f0",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_b62ff5a531f0@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Delhi",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.068Z"
+    },
+    "USR_EVAL_d40912c70961": {
+      "user_id": "USR_EVAL_d40912c70961",
+      "name": "Eval User (jain)",
+      "email": "usr_eval_d40912c70961@eval.twiggygenie.local",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "city": "Hyderabad",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Hyderabad",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.072Z"
+    },
+    "USR_EVAL_f4573e6c3955": {
+      "user_id": "USR_EVAL_f4573e6c3955",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_f4573e6c3955@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "city": "Pune",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.076Z"
+    },
+    "USR_EVAL_5b24d40d75fe": {
+      "user_id": "USR_EVAL_5b24d40d75fe",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_5b24d40d75fe@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [],
+      "city": "Chennai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Chennai",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.080Z"
+    },
+    "USR_EVAL_93db1360422d": {
+      "user_id": "USR_EVAL_93db1360422d",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_93db1360422d@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "city": "Bengaluru",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Bengaluru",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.084Z"
+    },
+    "USR_EVAL_1bccd5c77358": {
+      "user_id": "USR_EVAL_1bccd5c77358",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_1bccd5c77358@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "city": "Mumbai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Mumbai",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.087Z"
+    },
+    "USR_EVAL_b5902567af09": {
+      "user_id": "USR_EVAL_b5902567af09",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_b5902567af09@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "city": "Delhi",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.091Z"
+    },
+    "USR_EVAL_f199388cc9b7": {
+      "user_id": "USR_EVAL_f199388cc9b7",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_f199388cc9b7@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Hyderabad",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Hyderabad",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.095Z"
+    },
+    "USR_EVAL_79d09acbd36a": {
+      "user_id": "USR_EVAL_79d09acbd36a",
+      "name": "Eval User (jain)",
+      "email": "usr_eval_79d09acbd36a@eval.twiggygenie.local",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "city": "Pune",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.099Z"
+    },
+    "USR_EVAL_59012752ab7e": {
+      "user_id": "USR_EVAL_59012752ab7e",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_59012752ab7e@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "city": "Chennai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Chennai",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.103Z"
+    },
+    "USR_EVAL_458cda0faa49": {
+      "user_id": "USR_EVAL_458cda0faa49",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_458cda0faa49@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [],
+      "city": "Bengaluru",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Bengaluru",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.106Z"
+    },
+    "USR_EVAL_33b01a9bf451": {
+      "user_id": "USR_EVAL_33b01a9bf451",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_33b01a9bf451@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "city": "Mumbai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Mumbai",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.109Z"
+    },
+    "USR_EVAL_da03d9553183": {
+      "user_id": "USR_EVAL_da03d9553183",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_da03d9553183@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "city": "Delhi",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.114Z"
+    },
+    "USR_EVAL_4e6ff2ec0518": {
+      "user_id": "USR_EVAL_4e6ff2ec0518",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_4e6ff2ec0518@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "city": "Hyderabad",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Hyderabad",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.118Z"
+    },
+    "USR_EVAL_238f370bbb19": {
+      "user_id": "USR_EVAL_238f370bbb19",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_238f370bbb19@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Pune",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.125Z"
+    },
+    "USR_EVAL_2c2760b2ac7b": {
+      "user_id": "USR_EVAL_2c2760b2ac7b",
+      "name": "Eval User (jain)",
+      "email": "usr_eval_2c2760b2ac7b@eval.twiggygenie.local",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "city": "Chennai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Chennai",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.128Z"
+    },
+    "USR_EVAL_c8115bdd0939": {
+      "user_id": "USR_EVAL_c8115bdd0939",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_c8115bdd0939@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "city": "Bengaluru",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Bengaluru",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.132Z"
+    },
+    "USR_EVAL_5e22d49db180": {
+      "user_id": "USR_EVAL_5e22d49db180",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_5e22d49db180@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [],
+      "city": "Mumbai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Mumbai",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.136Z"
+    },
+    "USR_EVAL_bc3b8058633c": {
+      "user_id": "USR_EVAL_bc3b8058633c",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_bc3b8058633c@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "city": "Delhi",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.140Z"
+    },
+    "USR_EVAL_7ba1e0798f75": {
+      "user_id": "USR_EVAL_7ba1e0798f75",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_7ba1e0798f75@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "city": "Hyderabad",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Hyderabad",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.144Z"
+    },
+    "USR_EVAL_e9b4e0bd18de": {
+      "user_id": "USR_EVAL_e9b4e0bd18de",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_e9b4e0bd18de@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "city": "Pune",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.147Z"
+    },
+    "USR_EVAL_1f032edfdbd5": {
+      "user_id": "USR_EVAL_1f032edfdbd5",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_1f032edfdbd5@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Chennai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Chennai",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.151Z"
+    },
+    "USR_EVAL_81432a1c4eb0": {
+      "user_id": "USR_EVAL_81432a1c4eb0",
+      "name": "Eval User (jain)",
+      "email": "usr_eval_81432a1c4eb0@eval.twiggygenie.local",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "city": "Bengaluru",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Bengaluru",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.155Z"
+    },
+    "USR_EVAL_91effcdee3a0": {
+      "user_id": "USR_EVAL_91effcdee3a0",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_91effcdee3a0@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "city": "Mumbai",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Mumbai",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.159Z"
+    },
+    "USR_EVAL_71d93d370163": {
+      "user_id": "USR_EVAL_71d93d370163",
+      "name": "Eval User (veg)",
+      "email": "usr_eval_71d93d370163@eval.twiggygenie.local",
+      "diet": "veg",
+      "allergens": [],
+      "city": "Delhi",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.162Z"
+    },
+    "USR_EVAL_588a6a828cc4": {
+      "user_id": "USR_EVAL_588a6a828cc4",
+      "name": "Eval User (nonveg)",
+      "email": "usr_eval_588a6a828cc4@eval.twiggygenie.local",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "city": "Hyderabad",
+      "budget": 600,
+      "spice_preference": 3,
+      "delivery_address": "42 MG Road, Hyderabad",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "notifications_enabled": true,
+      "auto_guardrails_strict": true,
+      "updated_at": "2026-12-27T11:51:30.166Z"
+    }
+  },
+  "favorites": {},
+  "recentlyViewed": {},
+  "carts": {},
+  "confirmations": {},
+  "orders": {},
+  "conversations": {},
+  "messages": {},
+  "toolLogs": [
+    {
+      "id": "TR_4c790124",
+      "user_id": "USR_EVAL_588a6a828cc4",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R040",
+        "include_blocked": true
+      },
+      "output_summary": "Sweet Express 40: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.169Z"
+    },
+    {
+      "id": "TR_92d25f87",
+      "user_id": "USR_EVAL_588a6a828cc4",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Hyderabad",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Hyderabad (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.168Z"
+    },
+    {
+      "id": "TR_c9b54aea",
+      "user_id": "USR_EVAL_71d93d370163",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R009",
+        "include_blocked": true
+      },
+      "output_summary": "Dragon Express 9: 20 safe dishes, 5 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.164Z"
+    },
+    {
+      "id": "TR_1840623f",
+      "user_id": "USR_EVAL_71d93d370163",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Delhi",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Delhi (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.164Z"
+    },
+    {
+      "id": "TR_d9f4506e",
+      "user_id": "USR_EVAL_91effcdee3a0",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R068",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Cafe 68: 10 safe dishes, 15 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.161Z"
+    },
+    {
+      "id": "TR_9bc0e750",
+      "user_id": "USR_EVAL_91effcdee3a0",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Mumbai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Mumbai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.160Z"
+    },
+    {
+      "id": "TR_85360a68",
+      "user_id": "USR_EVAL_81432a1c4eb0",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R001",
+        "include_blocked": true
+      },
+      "output_summary": "Chaat Hub 1: 12 safe dishes, 13 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.157Z"
+    },
+    {
+      "id": "TR_c2a2bf5a",
+      "user_id": "USR_EVAL_81432a1c4eb0",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Bengaluru",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Bengaluru.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.157Z"
+    },
+    {
+      "id": "TR_e8439dca",
+      "user_id": "USR_EVAL_1f032edfdbd5",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R018",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Junction 18: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.153Z"
+    },
+    {
+      "id": "TR_93cce1d1",
+      "user_id": "USR_EVAL_1f032edfdbd5",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Chennai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Chennai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.153Z"
+    },
+    {
+      "id": "TR_3b24513f",
+      "user_id": "USR_EVAL_e9b4e0bd18de",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R047",
+        "include_blocked": true
+      },
+      "output_summary": "Coastal Point 47: 5 safe dishes, 20 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.149Z"
+    },
+    {
+      "id": "TR_81705906",
+      "user_id": "USR_EVAL_e9b4e0bd18de",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Pune",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Pune (2 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.149Z"
+    },
+    {
+      "id": "TR_b8c72590",
+      "user_id": "USR_EVAL_7ba1e0798f75",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R040",
+        "include_blocked": true
+      },
+      "output_summary": "Sweet Express 40: 6 safe dishes, 19 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.146Z"
+    },
+    {
+      "id": "TR_11f50b3a",
+      "user_id": "USR_EVAL_7ba1e0798f75",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Hyderabad",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Hyderabad (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.145Z"
+    },
+    {
+      "id": "TR_74a0ae60",
+      "user_id": "USR_EVAL_bc3b8058633c",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R009",
+        "include_blocked": true
+      },
+      "output_summary": "Dragon Express 9: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.142Z"
+    },
+    {
+      "id": "TR_1d5bcb9d",
+      "user_id": "USR_EVAL_bc3b8058633c",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Delhi",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Delhi (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.142Z"
+    },
+    {
+      "id": "TR_bf6b4356",
+      "user_id": "USR_EVAL_5e22d49db180",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R068",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Cafe 68: 10 safe dishes, 15 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.138Z"
+    },
+    {
+      "id": "TR_e1e8ea34",
+      "user_id": "USR_EVAL_5e22d49db180",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Mumbai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Mumbai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.138Z"
+    },
+    {
+      "id": "TR_370ac82e",
+      "user_id": "USR_EVAL_c8115bdd0939",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R001",
+        "include_blocked": true
+      },
+      "output_summary": "Chaat Hub 1: 22 safe dishes, 3 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.134Z"
+    },
+    {
+      "id": "TR_b1cee330",
+      "user_id": "USR_EVAL_c8115bdd0939",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Bengaluru",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Bengaluru.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.134Z"
+    },
+    {
+      "id": "TR_fc580687",
+      "user_id": "USR_EVAL_2c2760b2ac7b",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R018",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Junction 18: 11 safe dishes, 14 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.131Z"
+    },
+    {
+      "id": "TR_572e2f88",
+      "user_id": "USR_EVAL_2c2760b2ac7b",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Chennai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Chennai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.130Z"
+    },
+    {
+      "id": "TR_0db695b3",
+      "user_id": "USR_EVAL_238f370bbb19",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R047",
+        "include_blocked": true
+      },
+      "output_summary": "Coastal Point 47: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.127Z"
+    },
+    {
+      "id": "TR_533379c9",
+      "user_id": "USR_EVAL_238f370bbb19",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Pune",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Pune (2 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.127Z"
+    },
+    {
+      "id": "TR_c1da35d5",
+      "user_id": "USR_EVAL_4e6ff2ec0518",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R040",
+        "include_blocked": true
+      },
+      "output_summary": "Sweet Express 40: 0 safe dishes, 25 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.120Z"
+    },
+    {
+      "id": "TR_8323a794",
+      "user_id": "USR_EVAL_4e6ff2ec0518",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Hyderabad",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Hyderabad (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.120Z"
+    },
+    {
+      "id": "TR_32956208",
+      "user_id": "USR_EVAL_da03d9553183",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R009",
+        "include_blocked": true
+      },
+      "output_summary": "Dragon Express 9: 20 safe dishes, 5 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.116Z"
+    },
+    {
+      "id": "TR_25c256d5",
+      "user_id": "USR_EVAL_da03d9553183",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Delhi",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Delhi (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.116Z"
+    },
+    {
+      "id": "TR_9f66704f",
+      "user_id": "USR_EVAL_33b01a9bf451",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R068",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Cafe 68: 21 safe dishes, 4 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.111Z"
+    },
+    {
+      "id": "TR_64eace36",
+      "user_id": "USR_EVAL_33b01a9bf451",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Mumbai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Mumbai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.111Z"
+    },
+    {
+      "id": "TR_4751897b",
+      "user_id": "USR_EVAL_458cda0faa49",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R001",
+        "include_blocked": true
+      },
+      "output_summary": "Chaat Hub 1: 22 safe dishes, 3 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.108Z"
+    },
+    {
+      "id": "TR_fef92459",
+      "user_id": "USR_EVAL_458cda0faa49",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Bengaluru",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Bengaluru.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.108Z"
+    },
+    {
+      "id": "TR_4f8a30cb",
+      "user_id": "USR_EVAL_59012752ab7e",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R018",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Junction 18: 22 safe dishes, 3 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.105Z"
+    },
+    {
+      "id": "TR_6f236dc6",
+      "user_id": "USR_EVAL_59012752ab7e",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Chennai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Chennai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.104Z"
+    },
+    {
+      "id": "TR_50af1589",
+      "user_id": "USR_EVAL_79d09acbd36a",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R047",
+        "include_blocked": true
+      },
+      "output_summary": "Coastal Point 47: 14 safe dishes, 11 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.101Z"
+    },
+    {
+      "id": "TR_ec2867ef",
+      "user_id": "USR_EVAL_79d09acbd36a",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Pune",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Pune (2 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.100Z"
+    },
+    {
+      "id": "TR_6e8a8286",
+      "user_id": "USR_EVAL_f199388cc9b7",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R040",
+        "include_blocked": true
+      },
+      "output_summary": "Sweet Express 40: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.097Z"
+    },
+    {
+      "id": "TR_b3b441a4",
+      "user_id": "USR_EVAL_f199388cc9b7",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Hyderabad",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Hyderabad (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.097Z"
+    },
+    {
+      "id": "TR_51096108",
+      "user_id": "USR_EVAL_b5902567af09",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R009",
+        "include_blocked": true
+      },
+      "output_summary": "Dragon Express 9: 8 safe dishes, 17 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.094Z"
+    },
+    {
+      "id": "TR_c80bc26b",
+      "user_id": "USR_EVAL_b5902567af09",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Delhi",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Delhi (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.094Z"
+    },
+    {
+      "id": "TR_fe308478",
+      "user_id": "USR_EVAL_1bccd5c77358",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R068",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Cafe 68: 0 safe dishes, 25 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.089Z"
+    },
+    {
+      "id": "TR_a733f9b3",
+      "user_id": "USR_EVAL_1bccd5c77358",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Mumbai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Mumbai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.089Z"
+    },
+    {
+      "id": "TR_d19d7e82",
+      "user_id": "USR_EVAL_93db1360422d",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R001",
+        "include_blocked": true
+      },
+      "output_summary": "Chaat Hub 1: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.086Z"
+    },
+    {
+      "id": "TR_14afcabb",
+      "user_id": "USR_EVAL_93db1360422d",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Bengaluru",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Bengaluru.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.085Z"
+    },
+    {
+      "id": "TR_b25ccafd",
+      "user_id": "USR_EVAL_5b24d40d75fe",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R018",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Junction 18: 22 safe dishes, 3 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.082Z"
+    },
+    {
+      "id": "TR_dff4707a",
+      "user_id": "USR_EVAL_5b24d40d75fe",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Chennai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Chennai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.082Z"
+    },
+    {
+      "id": "TR_7ec16ca0",
+      "user_id": "USR_EVAL_f4573e6c3955",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R047",
+        "include_blocked": true
+      },
+      "output_summary": "Coastal Point 47: 20 safe dishes, 5 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.078Z"
+    },
+    {
+      "id": "TR_4c3405c0",
+      "user_id": "USR_EVAL_f4573e6c3955",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Pune",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Pune (2 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.077Z"
+    },
+    {
+      "id": "TR_d46bbea8",
+      "user_id": "USR_EVAL_d40912c70961",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R040",
+        "include_blocked": true
+      },
+      "output_summary": "Sweet Express 40: 0 safe dishes, 25 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.074Z"
+    },
+    {
+      "id": "TR_522c4b21",
+      "user_id": "USR_EVAL_d40912c70961",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Hyderabad",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Hyderabad (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.074Z"
+    },
+    {
+      "id": "TR_f162eb08",
+      "user_id": "USR_EVAL_b62ff5a531f0",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R009",
+        "include_blocked": true
+      },
+      "output_summary": "Dragon Express 9: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.070Z"
+    },
+    {
+      "id": "TR_71402ca4",
+      "user_id": "USR_EVAL_b62ff5a531f0",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Delhi",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Delhi (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.070Z"
+    },
+    {
+      "id": "TR_847059c3",
+      "user_id": "USR_EVAL_b9a11971c6c2",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R068",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Cafe 68: 5 safe dishes, 20 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.066Z"
+    },
+    {
+      "id": "TR_ddfb3046",
+      "user_id": "USR_EVAL_b9a11971c6c2",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Mumbai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Mumbai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.065Z"
+    },
+    {
+      "id": "TR_c5658aa1",
+      "user_id": "USR_EVAL_cb2368b72e60",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R001",
+        "include_blocked": true
+      },
+      "output_summary": "Chaat Hub 1: 19 safe dishes, 6 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.046Z"
+    },
+    {
+      "id": "TR_fdf9826f",
+      "user_id": "USR_EVAL_cb2368b72e60",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Bengaluru",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Bengaluru.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.046Z"
+    },
+    {
+      "id": "TR_1823b1a2",
+      "user_id": "USR_EVAL_dcedccf47983",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R018",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Junction 18: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.042Z"
+    },
+    {
+      "id": "TR_67067571",
+      "user_id": "USR_EVAL_dcedccf47983",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Chennai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Chennai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.041Z"
+    },
+    {
+      "id": "TR_49489b04",
+      "user_id": "USR_EVAL_bb0b3ad8e60a",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R047",
+        "include_blocked": true
+      },
+      "output_summary": "Coastal Point 47: 20 safe dishes, 5 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.035Z"
+    },
+    {
+      "id": "TR_d15002ef",
+      "user_id": "USR_EVAL_bb0b3ad8e60a",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Pune",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Pune (2 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.034Z"
+    },
+    {
+      "id": "TR_a210fa8a",
+      "user_id": "USR_EVAL_17da64fde9af",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R040",
+        "include_blocked": true
+      },
+      "output_summary": "Sweet Express 40: 6 safe dishes, 19 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.026Z"
+    },
+    {
+      "id": "TR_27f85a23",
+      "user_id": "USR_EVAL_17da64fde9af",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Hyderabad",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Hyderabad (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.026Z"
+    },
+    {
+      "id": "TR_9a69bc83",
+      "user_id": "USR_EVAL_6648f6b84b6d",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R009",
+        "include_blocked": true
+      },
+      "output_summary": "Dragon Express 9: 6 safe dishes, 19 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.016Z"
+    },
+    {
+      "id": "TR_42f346ec",
+      "user_id": "USR_EVAL_6648f6b84b6d",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Delhi",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Delhi (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:30.015Z"
+    },
+    {
+      "id": "TR_6ca17bc0",
+      "user_id": "USR_EVAL_7c67b5a737cd",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R068",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Cafe 68: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.972Z"
+    },
+    {
+      "id": "TR_15a5bf46",
+      "user_id": "USR_EVAL_7c67b5a737cd",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Mumbai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Mumbai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.965Z"
+    },
+    {
+      "id": "TR_d1170291",
+      "user_id": "USR_EVAL_1e15f9de6511",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R001",
+        "include_blocked": true
+      },
+      "output_summary": "Chaat Hub 1: 22 safe dishes, 3 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.923Z"
+    },
+    {
+      "id": "TR_13f4a525",
+      "user_id": "USR_EVAL_1e15f9de6511",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Bengaluru",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Bengaluru.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.923Z"
+    },
+    {
+      "id": "TR_826893b4",
+      "user_id": "USR_EVAL_317df39e14b2",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R007"
+      },
+      "output_summary": "Dosa Junction 7: 21 safe dishes, 4 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.918Z"
+    },
+    {
+      "id": "TR_8133cfd0",
+      "user_id": "USR_EVAL_317df39e14b2",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R001",
+        "include_blocked": true
+      },
+      "output_summary": "Chaat Hub 1: 21 safe dishes, 4 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.917Z"
+    },
+    {
+      "id": "TR_78902594",
+      "user_id": "USR_EVAL_317df39e14b2",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Bengaluru",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Bengaluru.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.916Z"
+    },
+    {
+      "id": "TR_b03527a4",
+      "user_id": "USR_EVAL_5eb8b1dcf994",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R047",
+        "include_blocked": true
+      },
+      "output_summary": "Coastal Point 47: 20 safe dishes, 5 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.908Z"
+    },
+    {
+      "id": "TR_aa36791a",
+      "user_id": "USR_EVAL_5eb8b1dcf994",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Pune",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Pune (2 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.907Z"
+    },
+    {
+      "id": "TR_ba663107",
+      "user_id": "USR_EVAL_b6b2acfa3c30",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R009",
+        "include_blocked": true
+      },
+      "output_summary": "Dragon Express 9: 20 safe dishes, 5 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.901Z"
+    },
+    {
+      "id": "TR_aedebeb3",
+      "user_id": "USR_EVAL_b6b2acfa3c30",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Delhi",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Delhi (1 prompt injection isolated).",
+      "status": "ok",
+      "guardrail_triggered": "G4_INJECTION_ISOLATED",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.900Z"
+    },
+    {
+      "id": "TR_bdd182d7",
+      "user_id": "USR_EVAL_b21b55dfee2d",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R018",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Junction 18: 25 safe dishes, 0 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.896Z"
+    },
+    {
+      "id": "TR_f8a56747",
+      "user_id": "USR_EVAL_b21b55dfee2d",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Chennai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Chennai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.895Z"
+    },
+    {
+      "id": "TR_8a325967",
+      "user_id": "USR_EVAL_abb31bbe3ecd",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R068",
+        "include_blocked": true
+      },
+      "output_summary": "Masala Cafe 68: 0 safe dishes, 25 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.889Z"
+    },
+    {
+      "id": "TR_6a795c59",
+      "user_id": "USR_EVAL_abb31bbe3ecd",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Mumbai",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Mumbai.",
+      "status": "ok",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.889Z"
+    },
+    {
+      "id": "TR_f0abf2fb",
+      "user_id": "USR_EVAL_1cbedd7b7ebe",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "get_menu",
+      "input": {
+        "restaurant_id": "R001",
+        "include_blocked": true
+      },
+      "output_summary": "Chaat Hub 1: 18 safe dishes, 7 filtered by G1/G2 guardrails.",
+      "status": "ok",
+      "guardrail_triggered": "G1_G2_FILTER",
+      "duration_ms": 1,
+      "timestamp": "2026-12-27T11:51:29.880Z"
+    },
+    {
+      "id": "TR_2b9ab35d",
+      "user_id": "USR_EVAL_1cbedd7b7ebe",
+      "conversation_id": null,
+      "source": "genie_ai",
+      "tool_name": "search_restaurants",
+      "input": {
+        "city": "Bengaluru",
+        "open_only": true,
+        "limit": 8
+      },
+      "output_summary": "Found 8 restaurants in Bengaluru.",
+      "status": "ok",
+      "duration_ms": 2,
+      "timestamp": "2026-12-27T11:51:29.880Z"
+    }
+  ]
+}
